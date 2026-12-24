@@ -1,0 +1,294 @@
+
+/* Загальні стилі */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  min-width: 320px;
+  overflow-x: hidden;
+  background-color: #0b0c10;
+  color: #f6f6f8;
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.6;
+}
+
+header, main, footer {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+p, footer {
+  color: #a1a3b0;
+}
+
+/* Шляпа */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  color: #f6f6f8;
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #c7f36b;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Кнопки та поля */
+button, input, select {
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  color: #f6f6f8;
+  background-color: #13151b;
+  border: 1px solid #2a2d37;
+  border-radius: 10px;
+  padding: 10px 14px;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Головний блок */
+.hero {
+  text-align: center;
+  padding: 40px 0;
+}
+
+h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 52px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  overflow-wrap: break-word;
+}
+
+/* Форма */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 520px;
+  margin: 28px auto 0;
+  padding: 24px;
+  text-align: left;
+  background-color: #13151b;
+  border: 1px solid #2a2d37;
+  border-radius: 18px;
+}
+
+input, select {
+  width: 100%;
+  min-width: 0;
+  background-color: #0b0c10;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.row label {
+  flex: 1;
+  min-width: 0;
+}
+
+.primary {
+  background-color: #c7f36b;
+  color: #10110c;
+  font-weight: bold;
+}
+
+#message {
+  margin: 0;
+  font-size: 14px;
+  overflow-wrap: break-word;
+}
+
+/* Блоки інструкцій */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+article {
+  min-width: 0;
+  padding: 20px;
+  background-color: #13151b;
+  border: 1px solid #2a2d37;
+  border-radius: 16px;
+  overflow-wrap: break-word;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Світла тема */
+[data-theme="light"] body {
+  background-color: #f7f8f3;
+  color: #15161c;
+}
+
+[data-theme="light"] .logo {
+  color: #15161c;
+}
+
+[data-theme="light"] .logo span {
+  color: #4d6b0f;
+}
+
+[data-theme="light"] p,
+[data-theme="light"] footer {
+  color: #555866;
+}
+
+[data-theme="light"] button,
+[data-theme="light"] form,
+[data-theme="light"] article {
+  color: #15161c;
+  background-color: #ffffff;
+  border-color: #d9dccf;
+}
+
+[data-theme="light"] input,
+[data-theme="light"] select {
+  color: #15161c;
+  background-color: #f7f8f3;
+  border-color: #d9dccf;
+}
+
+[data-theme="light"] .primary {
+  color: #ffffff;
+  background-color: #4d6b0f;
+}
+
+/* Планшети */
+@media (max-width: 900px) {
+  header, main, footer {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Телефони */
+@media (max-width: 700px) {
+  header, main, footer {
+    padding: 16px;
+  }
+
+  .hero {
+    padding: 30px 0;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .row label {
+    width: 100%;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  article {
+    width: 100%;
+  }
+
+  form {
+    padding: 20px;
+  }
+
+  .primary {
+    width: 100%;
+    min-height: 44px;
+  }
+}
+
+/* Маленькі телефони */
+@media (max-width: 400px) {
+  header, main, footer {
+    padding: 12px;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  .hero {
+    padding: 24px 0;
+  }
+
+  form {
+    padding: 16px;
+  }
+
+  .controls {
+    gap: 5px;
+  }
+
+  button, input, select {
+    font-size: 15px;
+  }
+
+  article {
+    padding: 16px;
+  }
+}
+
+/* Великі екрани */
+@media (min-width: 1200px) {
+  header, main, footer {
+    max-width: 1100px;
+  }
+}

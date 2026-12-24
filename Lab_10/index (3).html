@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuneBridge</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#">Tune<span>Bridge</span></a>
+    <div class="controls">
+      <button id="lang-toggle" type="button">EN</button>
+      <button id="theme-toggle" type="button">☀️</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 data-i18n="title">Твоя музика на будь-якій платформі</h1>
+      <p data-i18n="subtitle">Переносьте плейлисти між музичними сервісами без ручної роботи.</p>
+
+      <form id="demo-form">
+        <label for="playlist-url" data-i18n="urlLabel">Посилання на плейлист</label>
+        <input id="playlist-url" type="url" placeholder="https://..." required>
+        <div class="row">
+          <label><span data-i18n="from">Звідки</span>
+            <select id="source"><option>Spotify</option><option>Apple Music</option><option>YouTube Music</option></select>
+          </label>
+          <label><span data-i18n="to">Куди</span>
+            <select id="target"><option>Apple Music</option><option>Spotify</option><option>YouTube Music</option></select>
+          </label>
+        </div>
+        <button class="primary" type="submit" data-i18n="check">Перевірити плейлист</button>
+        <p id="message" role="status" data-i18n="demo">Демо-форма: Макет, я нічо не вмію підключати.</p>
+      </form>
+    </section>
+
+    <section class="steps">
+      <article><h2 data-i18n="step1">1. Вставте посилання</h2><p data-i18n="step1Text">Скопіюйте адресу плейлиста.</p></article>
+      <article><h2 data-i18n="step2">2. Оберіть платформи</h2><p data-i18n="step2Text">Вкажіть, звідки й куди перенести треки.</p></article>
+      <article><h2 data-i18n="step3">3. Слухайте</h2><p data-i18n="step3Text">Перевірте результат і вмикайте музику.</p></article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
